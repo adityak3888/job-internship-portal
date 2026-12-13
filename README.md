@@ -1,5 +1,5 @@
 ## Live Deployment
-- **Frontend (Vercel):** <paste-your-vercel-url-here>
+- **Frontend (Vercel):** https://job-internship-portal-nine.vercel.app/
 - **Backend API (Render):** https://job-internship-portal-a07e.onrender.com
 
 # HireTrack: Job & Internship Portal
