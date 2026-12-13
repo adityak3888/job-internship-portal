@@ -1,3 +1,7 @@
+## Live Deployment
+- **Frontend (Vercel):** <paste-your-vercel-url-here>
+- **Backend API (Render):** https://job-internship-portal-a07e.onrender.com
+
 # HireTrack: Job & Internship Portal
 
 React (Vite) + Tailwind frontend, Express REST API, MongoDB with Mongoose, JWT authentication with role-based access control.
@@ -80,24 +84,3 @@ All routes are under `/api`. Send `Authorization: Bearer <token>` on protected r
 
 bcrypt password hashing, JWT checked against the database on every request, role and ownership checks on the server, field allow-lists, admin sign-up blocked, hashed single-use reset tokens (15 minutes), and rate limiting on login, register and reset.
 
-## Before real users
-
-- **Email is not connected.** In development the reset link is shown on screen and in the server console. In production no link is delivered until you add an email provider in `authController.forgotPassword`.
-- Resumes are links (Drive, portfolio site), not file uploads.
-- The token is kept in `localStorage`; consider httpOnly cookies for a higher-security deployment.
-- Rate limiting is in memory, so it resets on restart and is per server instance.
-- Admin lists show the latest 500 records. Applicant lists are not paginated.
-- No automated test suite is included.
-
-## What has and has not been tested
-
-Tested: the client builds; API permission, ownership and validation checks with database calls stubbed; pages clicked through in a headless browser with sample API responses.
-
-**Not tested: anything against a real MongoDB** (saving and reading data, the seed script, search queries, unique indexes). After setup, run this once:
-
-1. `npm run seed`, then log in with each demo account.
-2. As candidate: search, apply, check that a second application is refused, withdraw.
-3. As employer: post, edit and close a job; change an applicant's status.
-4. Check the candidate receives the notification.
-5. As admin: hide a job, suspend and reinstate a user, delete a test user.
-6. Reset a password using the development link.
