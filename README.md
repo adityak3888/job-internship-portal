@@ -1,7 +1,7 @@
-## Live Deployment
- **Frontend (Vercel):** https://job-internship-portal-nine.vercel.app/
- **Backend API (Render):** https://job-internship-portal-a07e.onrender.com
-**Video Walkthrough (YouTube):** https://www.youtube.com/watch?v=JFeHcsQyzHQ
+## Live Links & Demo
+- **Live Web App (Vercel):** https://job-internship-portal-nine.vercel.app/
+- **Backend API (Render):** https://job-internship-portal-a07e.onrender.com
+- **Video Walkthrough (YouTube):** https://www.youtube.com/watch?v=JFeHcsQyzHQ
 
 # HireTrack: Job & Internship Portal
 
